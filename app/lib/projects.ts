@@ -31,7 +31,7 @@ export const personalProjects: Project[] = [
     role: "Solo developer: design, build, testing, deployment",
     period: "October 2026 – present",
     description:
-      "Web app for getting 1% better every day: habits, AI learning tracks, goals that adjust when you fall behind, contacts, Google Calendar and money, all on one Today page.",
+      "Web app for getting 1% better every day: habits, AI learning tracks, goals that adjust when you fall behind, contacts, Google Calendar and money, all on one Today page. On the live site, Try the demo opens a sample account with no sign-in needed.",
     highlights: [
       "Built AI features on the Claude API, server-side only and personalised from a short profile: every response must pass a schema, generated content is cached, calls count toward a daily limit, and a demo mode runs the whole app without an API key.",
       "Designed a goal engine of pure functions that works out on track, behind or at risk and moves the remaining dates when you slip, alongside read-only Google Calendar sync with encrypted tokens and budgets stored in integer cents.",
@@ -81,6 +81,10 @@ export const personalProjects: Project[] = [
       {
         title: "Evals for the AI, with a sandbox",
         body: "A schema proves a lesson's shape, not that it's right. An eval script asks the real AI for eight lessons and checks them, including running each JavaScript example in a separate Node process with no files, network or secrets, to confirm it prints what the lesson claims. Its first failures were my own checks being too strict.",
+      },
+      {
+        title: "A live demo that can't cost anything",
+        body: "Try the demo creates a brand-new account per click with three weeks of sample data in the visitor's timezone, so no one sees another visitor's changes and the button can't sign anyone in as someone else. Demo accounts never call the AI or Google, are deleted after 24 hours, and are capped at 50 an hour.",
       },
       {
         title: "Goal schedules are pure functions",
