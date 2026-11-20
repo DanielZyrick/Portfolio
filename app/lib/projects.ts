@@ -31,12 +31,13 @@ export const personalProjects: Project[] = [
     role: "Solo developer: design, build, testing, deployment",
     period: "October 2026 – present",
     description:
-      "Web app for getting 1% better every day: habits, AI learning tracks, goals that adjust when you fall behind, contacts, Google Calendar and money, all on one Today page. On the live site, Try the demo opens a sample account with no sign-in needed.",
+      "Web app for getting 1% better every day: habits, AI learning tracks, goals that adjust when you fall behind, contacts, Google Calendar and money, all on one Today page, plus a weekly review that adds it up. On the live site, Try the demo opens a sample account with no sign-in needed.",
     highlights: [
       "Built AI features on the Claude API, server-side only and personalised from a short profile: every response must pass a schema, generated content is cached, calls count toward a daily limit, and a demo mode runs the whole app without an API key.",
       "Designed a goal engine of pure functions that works out on track, behind or at risk and moves the remaining dates when you slip, alongside read-only Google Calendar sync with encrypted tokens and budgets stored in integer cents.",
       "Measured the AI, not just validated it: evals score real lessons for exercise order, sound answers and diagrams, and run each code example in a locked-down Node sandbox to check it prints what the lesson says. A second set checks the grader of written answers is fair and can't be talked into marking a wrong answer correct.",
-      "Shipped in small commits with 415 unit tests and 34 end-to-end flows on desktop and phone, with every migration run on production before the code that needs it.",
+      "Built a weekly review across the whole app from pure, tested functions instead of the AI: the days you showed up, numbers compared with the same days of last week, and what got done, all in the user's timezone.",
+      "Shipped in small commits with 489 unit tests and 37 end-to-end flows on desktop and phone, with every migration run on production before the code that needs it.",
     ],
     tech: ["Next.js 16", "React 19", "TypeScript", "PostgreSQL", "Kysely", "Auth.js", "Claude API", "Tailwind", "Vitest", "Playwright"],
     repo: "https://github.com/DanielZyrick/Compound",
@@ -46,6 +47,11 @@ export const personalProjects: Project[] = [
         src: "compound/lesson.jpg",
         alt: "A lesson on map and filter: a code example with its expected output, and a diagram comparing the two methods",
         caption: "An AI-written lesson: coloured code with its real output, and a diagram the app draws from the AI's labels.",
+      },
+      {
+        src: "compound/review.jpg",
+        alt: "Week in review: a sentence about the week, a dot for each day showed up, four numbers compared with last week, and each habit's week",
+        caption: "Week in review: the whole app's week in one page, compared with the same days of last week.",
       },
       {
         src: "compound/learn.jpg",
