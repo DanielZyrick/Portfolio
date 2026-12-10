@@ -31,15 +31,17 @@ export const personalProjects: Project[] = [
     role: "Solo developer: design, build, testing, deployment",
     period: "October 2026 – present",
     description:
-      "Web app for getting 1% better every day: habits, AI learning tracks, goals that adjust when you fall behind, contacts, Google Calendar and money, all on one Today page, plus a weekly review that adds it up. On the live site, Try the demo opens a sample account with no sign-in needed.",
+      "Web app for getting 1% better every day: habits, AI learning tracks with code you can run in the browser, goals that adjust when you fall behind, contacts, Google Calendar and money, all on one Today page, plus a weekly review that adds it up. On the live site, Try the demo opens a sample account with no sign-in needed.",
     highlights: [
       "Built AI features on the Claude API, server-side only and personalised from a short profile: every response must pass a schema, generated content is cached, calls count toward a daily limit, and a demo mode runs the whole app without an API key.",
       "Designed a goal engine of pure functions that works out on track, behind or at risk and moves the remaining dates when you slip, alongside read-only Google Calendar sync with encrypted tokens and budgets stored in integer cents.",
       "Measured the AI, not just validated it: evals score real lessons for exercise order, sound answers and diagrams, and run each code example in a locked-down Node sandbox to check it prints what the lesson says. A second set checks the grader of written answers is fair and can't be talked into marking a wrong answer correct.",
+      "Let learners run Python, SQL, JavaScript and TypeScript in the browser without loosening the site's security policy: each language runs in a Web Worker under a policy of its own, with no network for JavaScript and SQL and a single folder for Python, and is stopped after three seconds.",
+      "Turned wrong answers into review: mistakes are worked out from saved answers, never stored; Practice this has the AI write one fresh exercise on the same idea, and a fixed mistake comes back a week later to check it stuck.",
       "Built a weekly review across the whole app from pure, tested functions instead of the AI: the days you showed up, numbers compared with the same days of last week, and what got done, all in the user's timezone.",
-      "Shipped in small commits with 489 unit tests and 37 end-to-end flows on desktop and phone, with every migration run on production before the code that needs it.",
+      "Shipped in small commits with 760 unit tests and 55 end-to-end flows on desktop and phone, including an accessibility scan of every page against WCAG 2.1 AA. CI runs on every push, and every migration runs on production before the code that needs it.",
     ],
-    tech: ["Next.js 16", "React 19", "TypeScript", "PostgreSQL", "Kysely", "Auth.js", "Claude API", "Tailwind", "Vitest", "Playwright"],
+    tech: ["Next.js 16", "React 19", "TypeScript", "PostgreSQL", "Kysely", "Auth.js", "Claude API", "Pyodide", "Tailwind", "Vitest", "Playwright"],
     repo: "https://github.com/DanielZyrick/Compound",
     writeup: "https://github.com/DanielZyrick/Compound/blob/main/docs/WRITEUP.md",
     gallery: [
@@ -47,6 +49,11 @@ export const personalProjects: Project[] = [
         src: "compound/lesson.jpg",
         alt: "A lesson on map and filter: a code example with its expected output, and a diagram comparing the two methods",
         caption: "An AI-written lesson: coloured code with its real output, and a diagram the app draws from the AI's labels.",
+      },
+      {
+        src: "compound/run.jpg",
+        alt: "A Python example after pressing Run: it printed 16, and a tick says it matches the expected output",
+        caption: "Python running in the browser, checked against the output the lesson promised.",
       },
       {
         src: "compound/review.jpg",
@@ -87,6 +94,10 @@ export const personalProjects: Project[] = [
       {
         title: "Evals for the AI, with a sandbox",
         body: "A schema proves a lesson's shape, not that it's right. An eval script asks the real AI for eight lessons and checks them, including running each JavaScript example in a separate Node process with no files, network or secrets, to confirm it prints what the lesson claims. Its first failures were my own checks being too strict.",
+      },
+      {
+        title: "Running code without loosening the security policy",
+        body: "Running code someone typed means building code from text, which the site's Content Security Policy forbids. A Web Worker follows the policy sent with its own script, not the page's, so each language gets a worker with a policy of its own, and the page's policy didn't change at all. A worker can't see the page, its cookies or the session.",
       },
       {
         title: "A live demo that can't cost anything",
