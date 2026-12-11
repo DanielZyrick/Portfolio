@@ -24,6 +24,13 @@ export default function HomeHero() {
         <div className="flex flex-col absolute bottom-4 sm:bottom-7 right-5 sm:right-10 md:right-20 font-light text-md sm:text-lg lg:text-xl">
           <Link
             className="hover:underline decoration-1 underline-offset-8"
+            href="https://github.com/DanielZyrick"
+            target="_blank"
+          >
+            GitHub
+          </Link>
+          <Link
+            className="hover:underline decoration-1 underline-offset-8"
             href="https://instagram.com/dzyrick2"
             target="_blank"
           >
@@ -35,13 +42,6 @@ export default function HomeHero() {
             target="_blank"
           >
             Facebook
-          </Link>
-          <Link
-            className="hover:underline decoration-1 underline-offset-8"
-            href="https://github.com/DanielZyrick"
-            target="_blank"
-          >
-            GitHub
           </Link>
           <Link
             className="hover:underline decoration-1 underline-offset-8"

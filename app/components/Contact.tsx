@@ -86,6 +86,13 @@ export default function Contact() {
         </div>
         <div className="flex gap-1.5 max-[450px]:mt-5">
           <Link
+            href="https://github.com/DanielZyrick"
+            target="_blank"
+            aria-label="GitHub"
+          >
+            <BsGithub size={25} />
+          </Link>
+          <Link
             href="https://instagram.com/dzyrick2"
             target="_blank"
             aria-label="Instagram"
@@ -98,13 +105,6 @@ export default function Contact() {
             aria-label="Facebook"
           >
             <BsFacebook size={25} />
-          </Link>
-          <Link
-            href="https://github.com/DanielZyrick"
-            target="_blank"
-            aria-label="GitHub"
-          >
-            <BsGithub size={25} />
           </Link>
         </div>
       </div>

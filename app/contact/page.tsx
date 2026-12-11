@@ -82,6 +82,13 @@ export default function Contact() {
               <p className="text-2xl mb-3">Socials</p>
               <address className="flex flex-col text-xl font-extralight gap-y-1">
                 <Link
+                  href="https://github.com/DanielZyrick"
+                  target="_blank"
+                  className="hover:underline decoration-1 underline-offset-8"
+                >
+                  GitHub
+                </Link>
+                <Link
                   href="https://instagram.com/dzyrick2"
                   target="_blank"
                   className="hover:underline decoration-1 underline-offset-8"
@@ -94,13 +101,6 @@ export default function Contact() {
                   className="hover:underline decoration-1 underline-offset-8"
                 >
                   Facebook
-                </Link>
-                <Link
-                  href="https://github.com/DanielZyrick"
-                  target="_blank"
-                  className="hover:underline decoration-1 underline-offset-8"
-                >
-                  GitHub
                 </Link>
               </address>
             </div>
