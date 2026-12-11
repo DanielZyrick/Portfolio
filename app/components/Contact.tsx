@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useLayoutEffect, useRef } from "react";
 import { AiFillInstagram } from "react-icons/ai";
-import { BsFacebook } from "react-icons/bs";
+import { BsFacebook, BsGithub } from "react-icons/bs";
 import gsap from "gsap";
 
 export default function Contact() {
@@ -98,6 +98,13 @@ export default function Contact() {
             aria-label="Facebook"
           >
             <BsFacebook size={25} />
+          </Link>
+          <Link
+            href="https://github.com/DanielZyrick"
+            target="_blank"
+            aria-label="GitHub"
+          >
+            <BsGithub size={25} />
           </Link>
         </div>
       </div>

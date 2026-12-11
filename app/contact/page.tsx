@@ -95,6 +95,13 @@ export default function Contact() {
                 >
                   Facebook
                 </Link>
+                <Link
+                  href="https://github.com/DanielZyrick"
+                  target="_blank"
+                  className="hover:underline decoration-1 underline-offset-8"
+                >
+                  GitHub
+                </Link>
               </address>
             </div>
           </div>

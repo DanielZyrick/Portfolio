@@ -38,6 +38,13 @@ export default function HomeHero() {
           </Link>
           <Link
             className="hover:underline decoration-1 underline-offset-8"
+            href="https://github.com/DanielZyrick"
+            target="_blank"
+          >
+            GitHub
+          </Link>
+          <Link
+            className="hover:underline decoration-1 underline-offset-8"
             href="mailto:daniel.gayao7@gmail.com"
           >
             Email
