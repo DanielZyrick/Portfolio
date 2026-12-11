@@ -39,8 +39,8 @@ export const personalProjects: Project[] = [
       "Let learners run Python, SQL, JavaScript and TypeScript in the browser without loosening the site's security policy: each language runs in a Web Worker under a policy of its own, with no network for JavaScript and SQL and a single folder for Python, and is stopped after three seconds.",
       "Turned wrong answers into review: mistakes are worked out from saved answers, never stored; Practice this has the AI write one fresh exercise on the same idea, and a fixed mistake comes back a week later to check it stuck.",
       "Built a weekly review across the whole app from pure, tested functions instead of the AI: the days you showed up, numbers compared with the same days of last week, and what got done, all in the user's timezone.",
-      "Made it an installable app with push reminders, without email or a paid scheduler: devices are only accepted from real browser push services, an hourly GitHub Actions run calls a secret-protected endpoint, and each user's day is claimed in the database first, so nobody is reminded twice. Offline, Today opens from a copy kept on the device, deleted when you sign out.",
-      "Shipped in small commits with 786 unit tests and 60 end-to-end flows on desktop and phone, including an accessibility scan of every page against WCAG 2.1 AA. CI runs on every push, and every migration runs on production before the code that needs it.",
+      "Made it an installable app with push reminders, without email or a paid scheduler: devices are only accepted from real browser push services, an hourly GitHub Actions run calls a secret-protected endpoint, and each user's day is claimed in the database first, so nobody is reminded twice. Offline, Today opens from a copy kept on the device, deleted when you sign out. The app also follows the device's light or dark setting.",
+      "Shipped in small commits with 786 unit tests and 60 end-to-end flows on desktop and phone, including an accessibility scan of every page against WCAG 2.1 AA, in light and dark mode. CI runs on every push, and every migration runs on production before the code that needs it.",
     ],
     tech: ["Next.js 16", "React 19", "TypeScript", "PostgreSQL", "Kysely", "Auth.js", "Claude API", "Pyodide", "Tailwind", "Vitest", "Playwright"],
     repo: "https://github.com/DanielZyrick/Compound",
@@ -85,6 +85,11 @@ export const personalProjects: Project[] = [
         src: "compound/money.jpg",
         alt: "The Money page with a budget summary and spending by category",
         caption: "Monthly budgets per category, with what's left and whether you're on pace.",
+      },
+      {
+        src: "compound/today-dark.jpg",
+        alt: "The Today dashboard in dark mode: warm near-black paper, light text and a brighter green",
+        caption: "Dark mode follows the device setting, and every page passes the accessibility scan in both themes.",
       },
     ],
     decisions: [
