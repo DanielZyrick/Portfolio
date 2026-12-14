@@ -31,7 +31,7 @@ export const personalProjects: Project[] = [
     role: "Solo developer: design, build, testing, deployment",
     period: "October 2026 – present",
     description:
-      "Web app for getting 1% better every day: habits, AI learning tracks with code you can run in the browser, goals that adjust when you fall behind, contacts, Google Calendar and money, all on one Today page, plus a weekly review that adds it up and Ctrl+K search across all of it. It installs to a phone's home screen, opens Today even without a connection, and sends a reminder when something is left for the day. On the live site, Try the demo opens a sample account with no sign-in needed.",
+      "Web app for getting 1% better every day: habits with streaks (and rest days for when you're ill or away), AI learning tracks with code you can run in the browser, goals that adjust when you fall behind, contacts, Google Calendar and money, all on one Today page, plus a weekly review that adds it up and Ctrl+K search across all of it. It installs to a phone's home screen, opens Today even without a connection, and sends a reminder when something is left for the day. On the live site, Try the demo opens a sample account with no sign-in needed.",
     highlights: [
       "Built AI features on the Claude API, server-side only and personalised from a short profile: every response must pass a schema, generated content is cached, calls count toward a daily limit, and a demo mode runs the whole app without an API key.",
       "Designed a goal engine of pure functions that works out on track, behind or at risk and moves the remaining dates when you slip, alongside read-only Google Calendar sync with encrypted tokens and budgets stored in integer cents.",
@@ -39,9 +39,9 @@ export const personalProjects: Project[] = [
       "Let learners run Python, SQL, JavaScript and TypeScript in the browser without loosening the site's security policy: each language runs in a Web Worker under a policy of its own, with no network for JavaScript and SQL and a single folder for Python, and is stopped after three seconds.",
       "Turned wrong answers into review: mistakes are worked out from saved answers, never stored; Practice this has the AI write one fresh exercise on the same idea, and a fixed mistake comes back a week later to check it stuck.",
       "Built a weekly review across the whole app from pure, tested functions instead of the AI: the days you showed up, numbers compared with the same days of last week, and what got done, all in the user's timezone.",
-      "Made it an installable app with push reminders, without email or a paid scheduler: devices are only accepted from real browser push services, an hourly GitHub Actions run calls a secret-protected endpoint, and each user's day is claimed in the database first, so nobody is reminded twice. When one habit is left, the notification's Mark done button ticks it without opening the app. Offline, Today opens from a copy kept on the device, deleted when you sign out. The app also follows the device's light or dark setting.",
+      "Made it an installable app with push reminders, without email or a paid scheduler: devices are only accepted from real browser push services, an hourly GitHub Actions run calls a secret-protected endpoint, and each user's day is claimed in the database first, so nobody is reminded twice. When one habit is left, the notification's Mark done button ticks it without opening the app, and Undo takes it back. Offline, Today opens from a copy kept on the device, deleted when you sign out. The app also follows the device's light or dark setting.",
       "Measured before optimising, with Lighthouse on a phone profile and the bundle graph: nothing that streams in can push a page down any more, error tracking loads once the page is up, and the validation library stays out of pages that only needed a few maximum lengths, about a quarter less JavaScript up front. On the live site, blocking time while loading roughly halved and the phone score rose from 77–82 to 81–87.",
-      "Shipped in small commits with 811 unit tests and 64 end-to-end flows on desktop and phone, including an accessibility scan of every page against WCAG 2.1 AA, in light and dark mode. CI runs on every push, and every migration runs on production before the code that needs it.",
+      "Shipped in small commits with 839 unit tests and 67 end-to-end flows on desktop and phone, including an accessibility scan of every page against WCAG 2.1 AA, in light and dark mode. CI runs on every push, and every migration runs on production before the code that needs it.",
     ],
     tech: ["Next.js 16", "React 19", "TypeScript", "PostgreSQL", "Kysely", "Auth.js", "Claude API", "Pyodide", "Tailwind", "Vitest", "Playwright"],
     repo: "https://github.com/DanielZyrick/Compound",
@@ -109,6 +109,10 @@ export const personalProjects: Project[] = [
       {
         title: "Reminders without email or a paid scheduler",
         body: "Email needed a domain and a mail service, so reminders are web push notifications to the installed app. The server sends to an address the browser gives it, so it only accepts the real push services; anything else would let someone point the server at any address. Vercel's free plan schedules once a day, so GitHub Actions calls the app every hour, and a reminder still goes out up to three hours late if a run is delayed.",
+      },
+      {
+        title: "Rest days that keep streaks honest",
+        body: "A day in bed with a fever shouldn't wipe out a 40-day streak, but unlimited skips would make streaks meaningless. A habit gets two rest days a month, kept in their own table rather than as a kind of check-in, so a rest can never count as done. Streaks skip them like a day the habit isn't scheduled, and the monthly limit is checked with the habit's row locked, so two quick taps can't take a third.",
       },
       {
         title: "A live demo that can't cost anything",
