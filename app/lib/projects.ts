@@ -63,6 +63,11 @@ export const personalProjects: Project[] = [
         caption: "Week in review: the whole app's week in one page, compared with the same days of last week.",
       },
       {
+        src: "compound/month.jpg",
+        alt: "Month in review: each habit's month as a small calendar with its notes, and two goals with how far each got that month, one finished on November 24",
+        caption: "Month in review: each habit's month, and how far each goal got, from where it stood on the 1st.",
+      },
+      {
         src: "compound/year.jpg",
         alt: "Your year on the Progress page: a square for each day of the last 12 months, shaded by how much got done, and four sentences about patterns in the last 12 weeks",
         caption: "A year of habits at a glance, and patterns the code finds in the last 12 weeks, each shown only once there's enough data to be fair.",
