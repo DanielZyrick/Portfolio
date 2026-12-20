@@ -68,6 +68,11 @@ export const personalProjects: Project[] = [
         caption: "Month in review: each habit's month, and how far each goal got, from where it stood on the 1st.",
       },
       {
+        src: "compound/review-year.jpg",
+        alt: "Year in review: a sentence about the year so far, four numbers compared with last year, and a bar for each month's days showed up, with October named the best month",
+        caption: "Year in review: the year so far, month by month, summed up by code rather than the AI.",
+      },
+      {
         src: "compound/year.jpg",
         alt: "Your year on the Progress page: a square for each day of the last 12 months, shaded by how much got done, and four sentences about patterns in the last 12 weeks",
         caption: "A year of habits at a glance, and patterns the code finds in the last 12 weeks, each shown only once there's enough data to be fair.",
