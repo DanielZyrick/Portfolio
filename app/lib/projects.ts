@@ -73,6 +73,11 @@ export const personalProjects: Project[] = [
         caption: "Year in review: the year so far, month by month, summed up by code rather than the AI.",
       },
       {
+        src: "compound/share.jpg",
+        alt: "Three share pictures side by side: 2026 with a bar for each month, November 2026 as a calendar of days showed up, and the week of Dec 7 to 13 as seven days, five filled green",
+        caption: "Share your year, month and week: a picture drawn on the server, with counts only, never money or names.",
+      },
+      {
         src: "compound/year.jpg",
         alt: "Your year on the Progress page: a square for each day of the last 12 months, shaded by how much got done, and four sentences about patterns in the last 12 weeks",
         caption: "A year of habits at a glance, and patterns the code finds in the last 12 weeks, each shown only once there's enough data to be fair.",
@@ -106,6 +111,11 @@ export const personalProjects: Project[] = [
         src: "compound/today-dark.jpg",
         alt: "The Today dashboard in dark mode: warm near-black paper, light text and a brighter green",
         caption: "Dark mode follows the device setting, and every page passes the accessibility scan in both themes.",
+      },
+      {
+        src: "compound/reminder.jpg",
+        alt: "Settings in the demo: Reminders, with today's reminder drawn like a notification: 3 habits left, 1 follow-up and 1 to-do due today, naming each one",
+        caption: "Today's reminder as it would arrive, built by the code that sends it, so even the demo can show reminders.",
       },
     ],
     decisions: [
