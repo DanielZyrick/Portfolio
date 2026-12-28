@@ -98,6 +98,11 @@ export const personalProjects: Project[] = [
         caption: "Contacts for networking, with touchpoints and follow-ups that show on Today.",
       },
       {
+        src: "compound/notes.jpg",
+        alt: "The Notes page: a board of coloured sticky notes, one pinned, a to-do due today with its Snooze button, and one that repeats every week",
+        caption: "Sticky notes and to-dos that can repeat every day, week or month, or be snoozed to tomorrow.",
+      },
+      {
         src: "compound/schedule.jpg",
         alt: "The Schedule page showing the next seven days of calendar events",
         caption: "The week ahead from Google Calendar, read-only and never stored.",
